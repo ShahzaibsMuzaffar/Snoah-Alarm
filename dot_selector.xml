@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Filled (selected = completed session) -->
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/amber"/>
+            <size android:width="10dp" android:height="10dp"/>
+        </shape>
+    </item>
+
+    <!-- Active current session (activated state) -->
+    <item android:state_activated="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/transparent"/>
+            <stroke android:width="1.5dp" android:color="@color/amber"/>
+            <size android:width="10dp" android:height="10dp"/>
+        </shape>
+    </item>
+
+    <!-- Default (not yet reached) -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/transparent"/>
+            <stroke android:width="1dp" android:color="@color/amber_dim"/>
+            <size android:width="10dp" android:height="10dp"/>
+        </shape>
+    </item>
+
+</selector>
